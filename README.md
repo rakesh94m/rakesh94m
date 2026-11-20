@@ -30,27 +30,11 @@
 
 ## About Me
 
-```java
-@RestController
-@RequestMapping("/rakesh")
-public class DeveloperProfile {
+I'm a Computer Science and Artificial Intelligence undergraduate focused on building scalable, production-ready software and practical AI applications. I work across the stack with **Java (Spring Boot)**, **Python**, and **React**, bridging clean backend architecture with applied machine learning and computer vision.
 
-    String role = "Full-Stack Developer | AI Builder";
-    String focus = "Building scalable, production-ready systems";
-
-    @GetMapping("/skills")
-    public String getExpertise() {
-        return "Combining Python, Java, and full-stack development "
-                + "with Applied AI.";
-    }
-
-    @GetMapping("/philosophy")
-    public String getPhilosophy() {
-        return "First, solve the problem. "
-                + "Then, write the code.";
-    }
-}
-```
+- Building full-stack platforms, REST APIs, and end-to-end ML pipelines.
+- Published research in assistive AI (Taylor & Francis) and presented at **IEEE TEMSMET 2026**.
+- Currently seeking **Software Engineering Internship** opportunities.
 
 ---
 
@@ -84,13 +68,23 @@ public class DeveloperProfile {
 
 ## Featured Projects
 
-### 🚀 NEXUS — Smart Campus Collaboration Platform
+### 🚗 Driver Distraction Detection System
+
+[![DRIVER DISTRACTION](https://img.shields.io/badge/DRIVER_DISTRACTION_SYSTEM-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rakesh94m/Driver-Distraction-Detection-System)
+
+A deep learning computer vision system trained on a self-collected dataset of 32,892 image frames across five driver behavior classes, built with a custom PyTorch CNN and prepared for edge deployment on NVIDIA Jetson.
+
+<sub>`Python` · `PyTorch` · `Deep Learning` · `CNN` · `Computer Vision`</sub>
+
+<br/><br/>
+
+### 🚀 NEXUS — AI-Powered Campus Collaboration Platform
 
 [![NEXUS PLATFORM](https://img.shields.io/badge/NEXUS_PLATFORM-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rakesh94m/nexus-campus-collaboration-platform)
 
-A full-stack capability-based collaboration platform with secure JWT authentication and an AI-powered skill-matching and career roadmap module using Google Gemini.
+A full-stack capability-based collaboration platform with a normalized 17-entity PostgreSQL schema, secure JWT authentication, and an AI-powered skill-matching and career roadmap module using Google Gemini.
 
-<sub>`Java` · `Spring Boot` · `PostgreSQL` · `React` · `Tailwind CSS`</sub>
+<sub>`Java` · `Spring Boot` · `PostgreSQL` · `React` · `Tailwind CSS` · `Gemini API`</sub>
 
 <br/><br/>
 
@@ -98,22 +92,13 @@ A full-stack capability-based collaboration platform with secure JWT authenticat
 
 [![FAKE JOB DETECTION](https://img.shields.io/badge/FAKE_JOB_DETECTION-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rakesh94m/An-Explainable-Hybrid-Machine-Learning-Framework-for-Fake-Job-Posting-Detection)
 
-**Accepted at IEEE TEMSMET 2026.**
+**Presented at IEEE TEMSMET 2026.**
 
-An explainable machine learning framework for detecting fraudulent job postings, featuring an end-to-end data pipeline and a low-latency Streamlit application.
+An explainable machine learning framework for detecting fraudulent job postings, benchmarking Random Forest, SVM, XGBoost, and LightGBM with an end-to-end data pipeline and real-time Streamlit app.
 
-<sub>`Python` · `Scikit-Learn` · `XGBoost` · `Streamlit`</sub>
+<sub>`Python` · `Scikit-Learn` · `XGBoost` · `LightGBM` · `Streamlit`</sub>
 
-<br/><br/>
-
-### 🔐 Merkle Tree Transaction Storage System
-
-[![MERKLE TREE SYSTEM](https://img.shields.io/badge/MERKLE_TREE_SYSTEM-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rakesh94m/merkle-tree-transaction-storage-system)
-
-A transaction verification system built by implementing the SHA-256 algorithm entirely from scratch, featuring a Flask and SQLite backend with a logarithmic-time proof-of-inclusion API.
-
-<sub>`Python` · `Flask` · `SQLite` · `Cryptography`</sub>
-
+<br/>
 
 <div align="center">
 
