@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&pause=99999999&color=F0F6FC&center=true&vCenter=true&repeat=false&width=640&height=66&lines=Hi%2C+I%27m+Rakesh+Meesa" alt="Hi, I'm Rakesh Meesa"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&pause=99999999&color=8B949E&center=true&vCenter=true&repeat=false&width=600&height=32&lines=Full-Stack+Developer+%7C+AI+Builder" alt="AI Engineering | Full-Stack Development"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&pause=99999999&color=8B949E&center=true&vCenter=true&repeat=false&width=600&height=32&lines=Full-Stack+Developer+%7C+AI+Builder" alt="Full-Stack Developer | AI Builder"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=0EA5E9&center=true&vCenter=true&width=850&height=36&lines=Backend+Engineering+%7C+Scalable+Systems+%7C+Applied+AI" alt="Backend Engineering | Scalable Systems | Applied AI"/>
 
